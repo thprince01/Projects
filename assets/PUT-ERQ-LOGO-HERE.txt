@@ -1,0 +1,1 @@
+Place your ERQ channel logo in this folder and name it erq-logo.png. The app will display it automatically.
